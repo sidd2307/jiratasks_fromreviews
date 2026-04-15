@@ -1,0 +1,8 @@
+streamlit
+pandas
+google-play-scraper
+crewai
+pydantic
+litellm
+python-dotenv
+typing
